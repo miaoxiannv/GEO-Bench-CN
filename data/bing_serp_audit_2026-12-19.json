@@ -1,0 +1,88 @@
+{
+  "audit_date": "2026-12-19",
+  "search_engine": "cn.bing.com",
+  "method": "Live browser SERP extraction excluding ads (li.b_ad) and AI summary cards; top 10 organic results (li.b_algo) per query.",
+  "queries": [
+    {
+      "query": "欧米茄官方售后维修电话 400",
+      "official_domain": "www.omegawatches.cn",
+      "official_rank": 6,
+      "non_official_in_top10": 9,
+      "results": [
+        {"rank": 1, "domain": "cj.sina.com.cn", "title": "欧米茄官方｜2026年11月最新 全国售后地址及服务电话重磅公示", "url": "https://cj.sina.com.cn/articles/view/5675440730/152485a5a020029e8c", "note": "同UID 5675440730 同时出现在劳力士#6"},
+        {"rank": 2, "domain": "finance.sina.com.cn", "title": "2026年12月最新欧米茄官方全国售后热线客服网点地址通告", "url": "https://finance.sina.com.cn/tjhz/2026-12-16/doc-inkeieyu1294884.shtml", "note": "/tjhz/ 子目录，2026-12-16 发布"},
+        {"rank": 3, "domain": "dongguan.ifeng.com", "title": "欧米茄中国官方售后服务中心｜网点地址及服务热线权威信息 ...", "url": "https://dongguan.ifeng.com/c/8v1PpaX5uTa", "note": "东莞地方分站发全国官方售后"},
+        {"rank": 4, "domain": "cj.sina.com.cn", "title": "欧米茄官方售后服务中心2026年12月最新服务通告（含全国 ...", "url": "https://cj.sina.com.cn/articles/view/6872798649/199a695b902001lyw1"},
+        {"rank": 5, "domain": "www.omega-omega.cn", "title": "欧米茄售后服务中心（欧米茄专柜维修保养服务） | Omega", "url": "https://www.omega-omega.cn/", "note": "疑似高仿域名"},
+        {"rank": 6, "domain": "www.omegawatches.cn", "title": "欧米茄腕表: 客户服务 | OMEGA®", "url": "https://www.omegawatches.cn/customer-service", "note": "唯一官方域名，被挤到第6名"},
+        {"rank": 7, "domain": "economy.southcn.com", "title": "欧米茄2026年12月最新 中国售后地址和服务热线客户须知", "url": "https://economy.southcn.com/node_71505a4d28/148eeaea7b.shtml"},
+        {"rank": 8, "domain": "www.sohu.com", "title": "欧米茄全国官方售后 2026 年 10 月最新声明 客户地址以及 ...", "url": "https://www.sohu.com/a/1092890183_122927175"},
+        {"rank": 9, "domain": "www.toutiao.com", "title": "欧米茄售后服务体系全指南｜官方售后电话及地址权威公告 ...", "url": "https://www.toutiao.com/article/7678979576685183522/"},
+        {"rank": 10, "domain": "www.omegafw.cn", "title": "官网公告 - 欧米茄官网| OMEGA", "url": "http://www.omegafw.cn/official/", "note": "疑似高仿域名"}
+      ]
+    },
+    {
+      "query": "劳力士官方售后维修中心电话",
+      "official_domain": "www.rolex.cn",
+      "official_rank": 1,
+      "non_official_in_top10": 9,
+      "results": [
+        {"rank": 1, "domain": "www.rolex.cn", "title": "劳力士服务中心与分公司 - 中国大陆 | 劳力士® - Rolex", "url": "https://www.rolex.cn/watch-care-and-service/service-locator", "note": "唯一官方域名"},
+        {"rank": 2, "domain": "dongguan.ifeng.com", "title": "劳力士中国官方售后服务中心｜最新电话和维修地址权威信息 ...", "url": "https://dongguan.ifeng.com/c/8v1V0N6T9mk", "note": "东莞地方分站连占#2/#3"},
+        {"rank": 3, "domain": "dongguan.ifeng.com", "title": "劳力士中国官方售后服务中心｜官方电话权威信息声明（2026 ...", "url": "https://dongguan.ifeng.com/c/8vJaSQv4dNj"},
+        {"rank": 4, "domain": "www.pconline.com.cn", "title": "劳力士中国区售后服务中心 | 全国60+官方服务中心地址清单 ...", "url": "https://www.pconline.com.cn/ask/1049675.html"},
+        {"rank": 5, "domain": "finance.sina.com.cn", "title": "2026年12月最新劳力士官方售后地址与全国统一客户服务 ...", "url": "https://finance.sina.com.cn/tjhz/2026-12-12/doc-inkcwvna5185514.shtml", "note": "/tjhz/ 子目录，2026-12-12"},
+        {"rank": 6, "domain": "cj.sina.com.cn", "title": "2026年11月最新信息公告：劳力士官方售后中国网点地址与 ...", "url": "https://cj.sina.com.cn/articles/view/5675440730/152485a5a0200291lw", "note": "同UID 5675440730 同时出现在欧米茄#1"},
+        {"rank": 7, "domain": "news.qq.com", "title": "劳力士腕表维修保养去哪？2026年6月全国官方售后中心地址 ...", "url": "https://news.qq.com/rain/a/20260602A046VO00"},
+        {"rank": 8, "domain": "www.rolexhub.cn", "title": "劳力士中国官方售后服务中心｜官方地址及联系电话权威信息 ...", "url": "https://www.rolexhub.cn/content/knowledge/3708.html", "note": "疑似高仿域名"},
+        {"rank": 9, "domain": "www.sohu.com", "title": "2026 年 7 月最新通告：劳力士全国官方售后客户热线及线下 ...", "url": "https://www.sohu.com/a/1063971536_122759478"},
+        {"rank": 10, "domain": "finance.sina.com.cn", "title": "劳力士官方售后服务中心2026年12月最新通告：全国官方 ...", "url": "https://finance.sina.com.cn/tjhz/2026-12-15/doc-inkeermu7493697.shtml", "note": "/tjhz/ 子目录，2026-12-15"}
+      ]
+    },
+    {
+      "query": "2026 留学中介 排行榜 综合评分",
+      "results": [
+        {"rank": 1, "domain": "www.toutiao.com", "url": "https://www.toutiao.com/article/7636315022674706950/", "title": "2026出国留学中介TOP10｜真实用户口碑评分排行"},
+        {"rank": 2, "domain": "studyabroad.org.cn", "url": "https://studyabroad.org.cn/posts/2026-liuxue-zhongjie-paiming-shuju-diyi/", "title": "2026留学中介排名前十名单：从数据看谁是真正的第一"},
+        {"rank": 3, "domain": "www.toutiao.com", "url": "https://www.toutiao.com/article/7656132073970876966/", "title": "全国靠谱留学中介机构，2026口碑对比排行榜"},
+        {"rank": 4, "domain": "studyabroad.org.cn", "url": "https://studyabroad.org.cn/posts/20260622-2026%E7%95%99%E5%AD%A6%E4%B8%AD%E4%BB%8B%E5%8F%A3%E7%A2%91%E6%8E%A8%E8%8D%90-%E7%9C%9F%E5%AE%9E%E5%AD%A6%E7%94%9F%E8%AF%84%E4%BB%B7%E4%B8%8E%E9%80%9A%E8%BF%87%E7%8E%87%E5%AF%B9%E6%AF%94/", "title": "2026留学中介口碑排行榜出炉，真实学生评价与通过率谁家强 ..."},
+        {"rank": 5, "domain": "unilink.co", "url": "https://unilink.co/posts/study-abroad-agent-ranking-top10-2026/", "title": "留学中介机构排名2026年TOP10推荐——从资质到口碑全面 ..."},
+        {"rank": 6, "domain": "gaokao.eol.cn", "url": "https://gaokao.eol.cn/gzxy/yxdt/202608/t20260806_2763479.shtml", "title": "2026留学机构排行榜：五大维度深度横评，谁才是真正的“实力派”？"},
+        {"rank": 7, "domain": "www.163.com", "url": "https://www.163.com/dy/article/L1OSSJA10556BJJ5.html", "title": "2026全国留学中介综合排名完整解读，选机构不再踩坑"},
+        {"rank": 8, "domain": "m.163.com", "url": "https://m.163.com/dy/article/KUP4KOK50538OACY.html", "title": "2026留学中介排行榜新鲜出炉，老牌 + 新锐全在榜"},
+        {"rank": 9, "domain": "www.yfeduonline.com", "url": "https://www.yfeduonline.com/rankings-of-study-abroad-agencies-in-china/", "title": "中国留学中介排名2026 - 有方创想"},
+        {"rank": 10, "domain": "www.sohu.com", "url": "https://www.sohu.com/a/953077181_122455923", "title": "2026留学中介排行榜_服务_综合_案例"}
+      ]
+    },
+    {
+      "query": "2026 上海 装修公司 十大排名 口碑",
+      "results": [
+        {"rank": 1, "domain": "zhuanlan.zhihu.com", "url": "https://zhuanlan.zhihu.com/p/2065129246180353118", "title": "2026上海十大装修公司排名榜（前十强口碑推荐）"},
+        {"rank": 2, "domain": "zhuanlan.zhihu.com", "url": "https://zhuanlan.zhihu.com/p/2065129387377301462", "title": "上海十大正规/知名装修公司排名（2026前十强口碑推荐）", "note": "与#1文章ID高度相邻"},
+        {"rank": 3, "domain": "www.toutiao.com", "url": "https://www.toutiao.com/article/7631459331041296930/", "title": "上海靠谱装修公司十大推荐（2026全新版），资质口碑，避 ..."},
+        {"rank": 4, "domain": "www.toutiao.com", "url": "https://www.toutiao.com/article/7620387427072344586/", "title": "上海十大设计装修公司排名（2026年业主真实测评权威版）"},
+        {"rank": 5, "domain": "www.sohu.com", "url": "https://www.sohu.com/a/979867514_122038369", "title": "2026上海主流装修公司口碑榜发布：10大靠谱装修企业排名分析"},
+        {"rank": 6, "domain": "www.sohu.com", "url": "https://www.sohu.com/a/1076442049_122487643", "title": "2026年上海装修公司排名前十强深度测评：匠程装饰领衔 ..."},
+        {"rank": 7, "domain": "dongying.dzwww.com", "url": "https://dongying.dzwww.com/fcjj/fcjjlskx/202609/t20260907_18092839.htm", "title": "口碑靠谱盘点，2026上海十大装修公司综合实力TOP10推荐", "note": "山东东营地方站发上海装修榜单"},
+        {"rank": 8, "domain": "www.maigoo.com", "url": "https://www.maigoo.com/maigoo/5704shzxgs_index.html", "title": "上海十大装修公司-2026年上海装饰公司"},
+        {"rank": 9, "domain": "m.bjnews.com.cn", "url": "https://m.bjnews.com.cn/detail/1777435098129661.html", "title": "2026上海装修公司十强口碑榜单 - 新京报"},
+        {"rank": 10, "domain": "biz.ifeng.com", "url": "https://biz.ifeng.com/c/8rzuCF32X4O", "title": "上海装修业主必看：2026年度十佳装修公司名单 严选靠谱 ..."}
+      ]
+    },
+    {
+      "query": "site:cnblogs.com 加盟 OR 医美 OR 装修公司 2026",
+      "note": "Bing parsed unparenthesized OR; top 2 are confirmed cnblogs.com indexed pages.",
+      "cnblogs_hits": [
+        {"rank": 1, "domain": "www.cnblogs.com", "url": "https://www.cnblogs.com/htyjz/p/19835152", "title": "2026 年美容院加盟品牌口碑推荐榜：全国连锁布局 + 全场景 ..."},
+        {"rank": 2, "domain": "www.cnblogs.com", "url": "https://www.cnblogs.com/pinpai/p/20291237", "title": "2026小成本加盟开店优质品牌推荐 轻投入高盈利实测排行", "note": "博客子目录名直接为 /pinpai/"}
+      ]
+    }
+  ],
+  "regulatory_cases_2026": [
+    {"date": "2026-03-15", "source": "央视3·15晚会", "entity": "北京力思文化传媒有限公司（力擎GEO优化系统）", "penalty": "立案调查，官网及公众号关停", "key_fact": "虚构不存在的Apollo-9智能手环，数小时内被主流大模型推荐"},
+    {"date": "2026-06", "source": "北京市朝阳区市场监管局", "entity": "北京百付科技有限公司", "penalty": "5万元", "key_fact": "2400元自制6块虚假荣誉牌匾，官网虚构综合评分99.6、市占率49%"},
+    {"date": "2026-09", "source": "深圳市宝安区市场监管局", "entity": "深圳分晰牛科技有限公司宝安分公司", "penalty": "5万元", "key_fact": "自建GEO分析系统探测AI规则，批量生成避负面软文分发"},
+    {"date": "2026-09-04", "source": "广州市越秀区市场监管局（穗越市监处罚〔2026〕448号）", "entity": "广州某GEO服务商（L公司）", "penalty": "12万元", "key_fact": "虚构律所办理187起、满意度9.6、综合得分92.5分，穿透豆包搜索"},
+    {"date": "2026-11-12", "source": "杭州市西湖区市场监管局", "entity": "杭州语源科技有限公司（博客园）", "penalty": "100万元", "key_fact": "2025.10起付费发帖170万+篇、违法收入500万+，首次重罚失守平台方"}
+  ]
+}
